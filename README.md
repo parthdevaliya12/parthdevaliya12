@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Parth Devaliya
+# 👋 Hi There, I'm PARTH DEVALIYA
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=MCA+Student+%7C+Software+Developer;Full-Stack+Developer" alt="Developer introduction" />
